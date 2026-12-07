@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "kdrwar",
+  "version": "1.0.0",
+  "name": "KDR War",
+  "description": "Tracks kills, deaths and KDR of your own clan during clan wars.",
+  "authors": [],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.kdrwar.KdrWarClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
